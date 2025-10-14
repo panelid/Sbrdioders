@@ -1,4 +1,3 @@
-import Link from "next/link"
 import { BookOpen, Phone, Mail } from "lucide-react"
 
 export function Footer() {
@@ -22,50 +21,13 @@ export function Footer() {
             </p>
           </div>
 
-          {/* Quick Links */}
+          {/* Info / Catatan */}
           <div>
-            <h3 className="font-semibold mb-4">Menu Utama</h3>
-            <ul className="space-y-2">
-              <li>
-                <Link
-                  href="/tentang"
-                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
-                >
-                  Tentang Tahsin
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/kelas"
-                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
-                >
-                  Kelas & Jadwal
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/biaya"
-                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
-                >
-                  Biaya & Fasilitas
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/pengajar"
-                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
-                >
-                  Pengajar
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/testimoni"
-                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
-                >
-                  Testimoni
-                </Link>
-              </li>
+            <h3 className="font-semibold mb-4">Info</h3>
+            <ul className="space-y-2 text-primary-foreground/80">
+              <li>Landing multi-layanan: MyRepublic, Qur'an Akademi, Domain, Crypto</li>
+              <li>Tidak mencantumkan alamat fisik</li>
+              <li>Sistem pembayaran Qur'an: Infaq semampunya</li>
             </ul>
           </div>
         </div>
@@ -89,9 +51,7 @@ export function Footer() {
           </div>
 
           <div className="text-center">
-            <p className="text-primary-foreground/70">
-              © 2025 Panel Qur'an Akademi. Semua hak dilindungi. Dibuat dengan ❤️ untuk umat Islam.
-            </p>
+            <p className="text-primary-foreground/70">© 2025 Panel Qur'an Akademi. Semua hak dilindungi.</p>
           </div>
         </div>
       </div>
